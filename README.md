@@ -6,9 +6,8 @@ This time I built a **parallel** workflow. An essay is sent to **three LLM evalu
 
 ## 🎥 Demo
 
-<!-- Replace the line below: edit this README on github.com, drag your .mp4 into the editor,
-     and GitHub inserts a https://github.com/user-attachments/assets/... link that plays inline. -->
-https://github.com/user-attachments/assets/REPLACE_WITH_YOUR_VIDEO
+https://github.com/user-attachments/assets/f30ae005-b9e5-41ea-a98c-4ee038cf12ee
+
 
 ## The workflow graph
 
