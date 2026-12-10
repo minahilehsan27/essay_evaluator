@@ -1,0 +1,23 @@
+# Secrets
+.env
+
+# Virtual environments
+venv/
+myvenv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Large video files: upload the demo to GitHub instead (see README)
+*.mp4
+*.mov
