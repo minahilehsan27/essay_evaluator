@@ -245,7 +245,7 @@ for mode, chunk in workflow.stream({'essay': essay}, stream_mode=['updates', 'va
 ├── assets/
 │   └── workflow_graph.png  # Graph image (regenerate with: python workflow.py)
 ├── requirements.txt
-├── .env.example            # Template for your Groq API key
+├── .env.example            # Template for  Groq API key
 └── .gitignore              # Keeps .env and venv/ out of git
 ```
 
@@ -294,12 +294,6 @@ The app opens at `http://localhost:8501`. To try a different Groq model, set `GR
 - A small local model is free and private, but slow for several calls. A hosted API like Groq is much faster, which matters once there is a UI and a real user waiting.
 - API keys belong in a `.env` file that is listed in `.gitignore`, never in the code.
 - `workflow.stream()` lets a UI show progress node by node, which makes the parallel execution visible.
-
-## 8. Next Steps
-
-- **Conditional workflow:** route weak essays (low score) to a "rewrite suggestions" node.
-- **Iterative workflow (evaluator–optimizer):** let an LLM revise the essay and re-evaluate it until the score passes a threshold.
-- Let the user choose the criteria and their weights for the overall score.
 
 ---
 
